@@ -16,6 +16,18 @@ This Python script creates a conversational AI assistant using OpenAI's API. The
 
 Download VS Code or Editor of your choice
 
+### Clone the Reposotry
+
+```
+git clone https://github.com/royxlab/Real-Estate-Assistant.git
+```
+
+Go to the Folder
+
+```
+cd Real-Estate-Assistant
+```
+
 ### create virtual Environment for python
 
 ```
@@ -63,7 +75,7 @@ Example Query:Enter your query (type 'exit' to end): I'm looking for a flat in C
 ```
 def create_assistant(client, file_id):
     assistant = client.beta.assistants.create(
-        name="Ottavio",
+        name="Real-Estate-Assistant",
         instructions=f"""add your instruction here"""
 
 ```
